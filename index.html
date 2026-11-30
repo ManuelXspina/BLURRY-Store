@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BLURRY - Tienda de gorras, gafas y ropa urbana. Estilo para todos los días.">
+  <title>BLURRY | Inicio</title>
+  <link rel="icon" href="https://res.cloudinary.com/ubpzttha/image/upload/v1796077740/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lexend:wght@400;700&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <img id="nav-logo" src="" alt="Logo BLURRY" width="44" height="44">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" href="#inicio" data-page="inicio">INICIO</a>
+        <a class="nav-link" href="#productos" data-page="productos">PRODUCTOS</a>
+        <a class="nav-link" href="#contactanos" data-page="contactanos">CONTACTANOS</a>
+        <a class="nav-link" href="#quienes-somos" data-page="quienes-somos">QUIENES SOMOS</a>
+      </div>
+
+      <a class="nav-pill" href="#inicio" aria-label="BLURRY inicio">
+        <img id="nav-pill-logo" src="" alt="" width="28" height="28" aria-hidden="true">
+        <span>BLURRY</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="page" aria-label="Inicio">
+      <div class="hero">
+        <div class="hero-left">
+          <div class="hero-copy">
+            <h1 class="hero-title">ESTILO PARA<br>TODOS LOS DÍAS.</h1>
+            <p class="hero-text">Encuentra los accesorios, complementos y las <span class="text-red">prendas</span> que van contigo.</p>
+          </div>
+          <img id="hero-shape" class="hero-shape" src="" alt="" width="180" height="120" aria-hidden="true">
+          <a class="btn btn-primary hero-cta" href="#productos">¡MÉRCATE AQUÍ!</a>
+        </div>
+        <div class="hero-right">
+          <img id="hero-image" class="hero-image" src="" alt="Modelo con estilo urbano usando accesorios BLURRY" width="960" height="1200" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="page" aria-label="Productos" hidden>
+      <div class="products-wrap section-dark">
+        <div class="container">
+          <h2 class="section-title section-title-center">LO GENÉRICO YA NO ES SUFICIENTE.</h2>
+
+          <div class="catalog-controls">
+            <form class="search-form" role="search" aria-label="Buscar productos" onsubmit="return false;">
+              <label class="visually-hidden" for="search-input">Buscar productos</label>
+              <input id="search-input" class="search-input" type="search" placeholder="Buscar por nombre, categoría o tag..." autocomplete="off">
+              <button id="search-clear" class="search-clear" type="button" aria-label="Limpiar búsqueda" hidden>✕</button>
+            </form>
+
+            <div class="filter-chips" role="group" aria-label="Filtrar por categoría">
+              <button class="chip is-active" type="button" data-filter="Todos">Todos</button>
+              <button class="chip" type="button" data-filter="Gorras">Gorras</button>
+              <button class="chip" type="button" data-filter="Urban">Urban</button>
+              <button class="chip" type="button" data-filter="Gafas">Gafas</button>
+            </div>
+          </div>
+
+          <div class="category-cards">
+            <button class="category-card" type="button" data-filter="Gorras">
+              <img id="cat-gorras-img" src="" alt="Categoría gorras" width="600" height="600" loading="lazy">
+              <span class="category-name">GORRAS</span>
+            </button>
+            <button class="category-card" type="button" data-filter="Urban">
+              <img id="cat-urban-img" src="" alt="Categoría urban" width="600" height="600" loading="lazy">
+              <span class="category-name">URBAN</span>
+            </button>
+            <button class="category-card" type="button" data-filter="Gafas">
+              <img id="cat-gafas-img" src="" alt="Categoría gafas" width="600" height="600" loading="lazy">
+              <span class="category-name">GAFAS</span>
+            </button>
+          </div>
+
+          <div class="catalog-cta-wrap">
+            <button id="catalog-reset" class="btn btn-light catalog-cta" type="button">
+              <span class="catalog-cta-main">CATALOGO</span>
+              <span class="catalog-cta-accent">ACTUAL</span>
+            </button>
+          </div>
+
+          <div class="catalog-meta">
+            <p id="results-count" class="results-count" aria-live="polite">0 productos</p>
+          </div>
+          <div id="catalog-grid" class="catalog-grid" aria-label="Listado de productos"></div>
+          <div id="empty-state" class="empty-state" hidden>
+            <p id="empty-message" class="empty-message">Sin resultados.</p>
+            <a id="empty-whatsapp" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Preguntar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contactanos" class="page" aria-label="Contáctanos" hidden>
+      <div class="split-contact">
+        <div class="contact-left">
+          <div class="contact-copy">
+            <h2 class="contact-title">¿YA ENCONTRASTE<br>LO TUYO?</h2>
+            <p class="contact-text">Preguntanos por disponibilidad, precios, dudas y envios, o cualquier otra cosa en la que <span class="text-red">BLURRY</span> te pueda ayudar.</p>
+            <a id="contact-whatsapp" class="btn btn-light btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+              CONTACTANOS POR WHATSAPP
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="24" height="24">
+                <path d="M7 17L17 7M17 7H8M17 7V16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <img id="contact-image" class="contact-image" src="" alt="Cliente con productos BLURRY" width="900" height="1200" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="quienes-somos" class="page" aria-label="Quiénes somos" hidden>
+      <div class="about section-dark">
+        <div class="container about-inner">
+          <div class="about-copy">
+            <h2 class="about-title">NO SE TRATA DE LO QUE LLEVAS,<br>SINO DE COMO LO LLEVAS.</h2>
+            <p class="about-text">En BLURRY reunimos ropa y accesorios para quienes buscan complementar su estilo a su manera.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#inicio" aria-label="Ir al inicio">
+        <img id="footer-logo" src="" alt="Logo BLURRY" width="323" height="150">
+      </a>
+      <div class="footer-contact">
+        <p class="footer-contact-title">CONTACTO</p>
+        <div class="footer-contact-row">
+          <a id="footer-instagram" href="https://instagram.com/blurry_storex" target="_blank" rel="noopener noreferrer">@blurry_storex</a>
+          <a id="footer-phone" href="https://wa.me/573016452870" target="_blank" rel="noopener noreferrer">+57 301 6452870</a>
+          <a id="footer-email" href="mailto:blurrycaps@gmail.com">blurrycaps@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
